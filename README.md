@@ -17,9 +17,7 @@ Node.js, Express.js, PostgreSQL
 5. Buka `http://localhost:3000`.
 
 ## Struktur tabel
-Tabel UMKM: `users`, `umkm`, `kategori`, `produk`, `keranjang`,
-`detail_keranjang`, `pesanan`, `detail_pesanan`, `pembayaran`,
-`pengiriman`, dan `riwayat_status_pesanan` (lihat folder `database`).
+`users`, `reports`, `responses` (lihat `database/schema.sql`).
 
 ## Endpoint
 | Method | Endpoint | Fungsi |
@@ -28,23 +26,6 @@ Tabel UMKM: `users`, `umkm`, `kategori`, `produk`, `keranjang`,
 | POST | /reports | Mengirim laporan baru |
 | PUT | /reports/:id | Admin menanggapi laporan dan memperbarui status |
 | DELETE | /reports/:id | Menghapus laporan |
-
-## Endpoint tabel UMKM
-
-Setiap endpoint berikut mendukung `GET`, `POST`, `PUT`, dan `DELETE`:
-
-| Base endpoint | Tabel |
-| :- | :- |
-| `/umkm` | UMKM |
-| `/kategori` | Kategori produk |
-| `/produk` | Produk |
-| `/keranjang` | Keranjang |
-| `/detail-keranjang` | Detail keranjang |
-| `/pesanan` | Pesanan |
-| `/detail-pesanan` | Detail pesanan |
-| `/pembayaran` | Pembayaran |
-| `/pengiriman` | Pengiriman |
-| `/riwayat-status-pesanan` | Riwayat status pesanan |
 
 ## Contoh body
 POST /reports
